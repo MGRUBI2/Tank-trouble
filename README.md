@@ -2,6 +2,7 @@
 
 ## O igri
 
+Seminarski projekt iz predmeta Objektno orjentirano programiranje.
 ovo je kopija Tank trouble (top down 2d shooter) igrice.
 Igra ima dva game moda:
 
@@ -21,8 +22,6 @@ Oba game moda igraju se bez ogranicenja, bodovi su zapisani na vrhu ekrana. Rund
 dostupne su dvije map koje izmjenjuju random.
 
 ## Instalacija 
-
-mozete klonirati rep sa "git clone https://gitlab.com/m_g_oop/oop-projekt-code.git".
 
 u novom projektu otvorite ove datoteke i pokrenite ih sa ctrl+ F5
 Prije kompajliranja programa trebate imati na racunalu i ukljuciti u projekt SDL2 biblioteke
